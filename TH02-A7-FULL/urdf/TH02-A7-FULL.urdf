@@ -9,17 +9,17 @@
     name="BASE_LINK">
     <inertial>
       <origin
-        xyz="-0.08171 7.40E-05 -0.01979"
+        xyz="-0.080753655 7.32E-05 0.001674899"
         rpy="0 0 0" />
       <mass
-        value="12.72953" />
+        value="13.74364" />
       <inertia
-        ixx="0.257062"
-        ixy="-0.000133"
-        ixz="0.031411"
-        iyy="0.316902"
-        iyz="0.000321"
-        izz="0.173619" />
+        ixx="0.342424723"
+        ixy="-0.000378241"
+        ixz="0.027919467"
+        iyy="0.4022907"
+        iyz="0.000322551"
+        izz="0.177114988" />
     </inertial>
     <visual>
       <origin
@@ -993,7 +993,7 @@
     name="FOREARM_R">
     <inertial>
       <origin
-        xyz="-0.00164 1.00E-05 -0.01407"
+        xyz="-0.0018 1.00E-05 -0.01407"
         rpy="0 0 0" />
       <mass
         value="0.47694" />
@@ -1111,17 +1111,17 @@
     name="PALM_R">
     <inertial>
       <origin
-        xyz="0.00201 0.00082 -0.02323"
+        xyz="0.00083925 0.035302367 -0.0123746"
         rpy="0 0 0" />
       <mass
-        value="0.20633" />
+        value="0.46302" />
       <inertia
-        ixx="0.00014"
-        ixy="0"
-        ixz="0"
-        iyy="0.00018"
-        iyz="0.00001"
-        izz="0.00023" />
+        ixx="0.000988652"
+        ixy="1.17E-05"
+        ixz="4.32E-06"
+        iyy="0.000441921"
+        iyz="-0.000150804"
+        izz="0.001248688" />
     </inertial>
     <visual>
       <origin
@@ -1148,10 +1148,10 @@
     </collision>
   </link>
   <joint
-    name="WRIST_YAW"
+    name="WRIST_YAW_R"
     type="revolute">
     <origin
-      xyz="0.13295 0 0"
+      xyz="0 0 0"
       rpy="3.141592653 -1.570796327 0" />
     <parent
       link="WRIST_R" />
@@ -1159,478 +1159,6 @@
       link="PALM_R" />
     <axis
       xyz="0 0 -1" />
-    <limit
-      command_effort="0"
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
-  </joint>
-  <link
-    name="INDEX_BASE_R">
-    <inertial>
-      <origin
-        xyz="0.01752 0.00639 -0.00205"
-        rpy="0 0 0" />
-      <mass
-        value="0.0227" />
-      <inertia
-        ixx="0"
-        ixy="0"
-        ixz="0"
-        iyy="0.00001"
-        iyz="0"
-        izz="0.00001" />
-    </inertial>
-    <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/INDEX_BASE_R.STL" />
-      </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.792156863 0.819607843 0.933333333 1" />
-      </material>
-    </visual>
-    <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/INDEX_BASE_R.STL" />
-      </geometry>
-    </collision>
-  </link>
-  <joint
-    name="PALM_AXIAL_R"
-    type="revolute">
-    <origin
-      xyz="0.024532 -0.008 -0.0115"
-      rpy="3.141592653 0 1.5708" />
-    <parent
-      link="PALM_R" />
-    <child
-      link="INDEX_BASE_R" />
-    <axis
-      xyz="0 0 -1" />
-    <limit
-      command_effort="0"
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
-  </joint>
-  <link
-    name="INDEX_PROXIMAL_R">
-    <inertial>
-      <origin
-        xyz="0.01634 0.00059 0.00045"
-        rpy="0 0 0" />
-      <mass
-        value="0.03741" />
-      <inertia
-        ixx="0"
-        ixy="0"
-        ixz="0"
-        iyy="0.00001"
-        iyz="0"
-        izz="0.00001" />
-    </inertial>
-    <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/INDEX_PROXIMAL_R.STL" />
-      </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.792156863 0.819607843 0.933333333 1" />
-      </material>
-    </visual>
-    <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/INDEX_PROXIMAL_R.STL" />
-      </geometry>
-    </collision>
-  </link>
-  <joint
-    name="INDEX_MCP_PITCH_R"
-    type="revolute">
-    <origin
-      xyz="0.04 0.008 -0.008"
-      rpy="-1.5708 0 0" />
-    <parent
-      link="INDEX_BASE_R" />
-    <child
-      link="INDEX_PROXIMAL_R" />
-    <axis
-      xyz="0 0 -1" />
-    <limit
-      command_effort="0"
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
-  </joint>
-  <link
-    name="INDEX_MIDDLE_R">
-    <inertial>
-      <origin
-        xyz="0.01736 0.00178 -0.00012"
-        rpy="0 0 0" />
-      <mass
-        value="0.03792" />
-      <inertia
-        ixx="0"
-        ixy="0"
-        ixz="0"
-        iyy="0.00001"
-        iyz="0"
-        izz="0.00001" />
-    </inertial>
-    <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/INDEX_MIDDLE_R.STL" />
-      </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.792156863 0.819607843 0.933333333 1" />
-      </material>
-    </visual>
-    <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/INDEX_MIDDLE_R.STL" />
-      </geometry>
-    </collision>
-  </link>
-  <joint
-    name="INDEX_PIP_PITCH_R"
-    type="revolute">
-    <origin
-      xyz="0.05 0 0"
-      rpy="0 0 0" />
-    <parent
-      link="INDEX_PROXIMAL_R" />
-    <child
-      link="INDEX_MIDDLE_R" />
-    <axis
-      xyz="0 0 1" />
-    <limit
-      command_effort="0"
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
-  </joint>
-  <link
-    name="MIDDLE_BASE_R">
-    <inertial>
-      <origin
-        xyz="0.01626 0.00593 0.00188"
-        rpy="0 0 0" />
-      <mass
-        value="0.02446" />
-      <inertia
-        ixx="0"
-        ixy="0"
-        ixz="0"
-        iyy="0.00001"
-        iyz="0"
-        izz="0.00001" />
-    </inertial>
-    <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/MIDDLE_BASE_R.STL" />
-      </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.792156863 0.819607843 0.933333333 1" />
-      </material>
-    </visual>
-    <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/MIDDLE_BASE_R.STL" />
-      </geometry>
-    </collision>
-  </link>
-  <joint
-    name="PALM_AXIAL_AUX_R"
-    type="revolute">
-    <origin
-      xyz="-0.024532 -0.008 -0.0115"
-      rpy="0 0 1.5708" />
-    <parent
-      link="PALM_R" />
-    <child
-      link="MIDDLE_BASE_R" />
-    <axis
-      xyz="0 0 1" />
-    <limit
-      command_effort="0"
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
-  </joint>
-  <link
-    name="MIDDLE_PROXIMAL_R">
-    <inertial>
-      <origin
-        xyz="0.01634 0.00058 -0.00045"
-        rpy="0 0 0" />
-      <mass
-        value="0.03741" />
-      <inertia
-        ixx="0"
-        ixy="0"
-        ixz="0"
-        iyy="0.00001"
-        iyz="0"
-        izz="0.00001" />
-    </inertial>
-    <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/MIDDLE_PROXIMAL_R.STL" />
-      </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.792156863 0.819607843 0.933333333 1" />
-      </material>
-    </visual>
-    <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/MIDDLE_PROXIMAL_R.STL" />
-      </geometry>
-    </collision>
-  </link>
-  <joint
-    name="MIDDLE_MCP_PITCH_R"
-    type="revolute">
-    <origin
-      xyz="0.04 0.008 0.008"
-      rpy="1.5708 0 0" />
-    <parent
-      link="MIDDLE_BASE_R" />
-    <child
-      link="MIDDLE_PROXIMAL_R" />
-    <axis
-      xyz="0 0 -1" />
-    <limit
-      command_effort="0"
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
-  </joint>
-  <link
-    name="MIDDLE_MIDDLE_R">
-    <inertial>
-      <origin
-        xyz="0.01736 0.00178 0.00012"
-        rpy="0 0 0" />
-      <mass
-        value="0.03792" />
-      <inertia
-        ixx="0"
-        ixy="0"
-        ixz="0"
-        iyy="0.00001"
-        iyz="0"
-        izz="0.00001" />
-    </inertial>
-    <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/MIDDLE_MIDDLE_R.STL" />
-      </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.792156863 0.819607843 0.933333333 1" />
-      </material>
-    </visual>
-    <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/MIDDLE_MIDDLE_R.STL" />
-      </geometry>
-    </collision>
-  </link>
-  <joint
-    name="MIDDLE_PIP_PITCH_R"
-    type="revolute">
-    <origin
-      xyz="0.05 0 0"
-      rpy="0 0 0" />
-    <parent
-      link="MIDDLE_PROXIMAL_R" />
-    <child
-      link="MIDDLE_MIDDLE_R" />
-    <axis
-      xyz="0 0 -1" />
-    <limit
-      command_effort="0"
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
-  </joint>
-  <link
-    name="THUMB_PROXIMAL_R">
-    <inertial>
-      <origin
-        xyz="0.03223 0.00066 0.00044"
-        rpy="0 0 0" />
-      <mass
-        value="0.03865" />
-      <inertia
-        ixx="0.00001"
-        ixy="0"
-        ixz="0"
-        iyy="0.00001"
-        iyz="0"
-        izz="0.00001" />
-    </inertial>
-    <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/THUMB_PROXIMAL_R.STL" />
-      </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.792156863 0.819607843 0.933333333 1" />
-      </material>
-    </visual>
-    <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/THUMB_PROXIMAL_R.STL" />
-      </geometry>
-    </collision>
-  </link>
-  <joint
-    name="THUMB_MCP_PITCH_R"
-    type="revolute">
-    <origin
-      xyz="-5.00E-05 0.03205 -0.0035"
-      rpy="1.5708 0 1.5708" />
-    <parent
-      link="PALM_R" />
-    <child
-      link="THUMB_PROXIMAL_R" />
-    <axis
-      xyz="0 0 1" />
-    <limit
-      command_effort="0"
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
-  </joint>
-  <link
-    name="THUMB_MIDDLE_R">
-    <inertial>
-      <origin
-        xyz="0.02288 0.00209 0.00015"
-        rpy="0 0 0" />
-      <mass
-        value="0.02022" />
-      <inertia
-        ixx="0"
-        ixy="0"
-        ixz="0"
-        iyy="0.00001"
-        iyz="0"
-        izz="0" />
-    </inertial>
-    <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/THUMB_MIDDLE_R.STL" />
-      </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.792156863 0.819607843 0.933333333 1" />
-      </material>
-    </visual>
-    <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/THUMB_MIDDLE_R.STL" />
-      </geometry>
-    </collision>
-  </link>
-  <joint
-    name="THUMB_PIP_PITCH_R"
-    type="revolute">
-    <origin
-      xyz="0.05 0 0"
-      rpy="0 0 0" />
-    <parent
-      link="THUMB_PROXIMAL_R" />
-    <child
-      link="THUMB_MIDDLE_R" />
-    <axis
-      xyz="0 0 1" />
     <limit
       command_effort="0"
       lower="0"
@@ -1878,16 +1406,16 @@
     name="FOREARM_L">
     <inertial>
       <origin
-        xyz="0.00164 2.00E-05 -0.01407"
+        xyz="-0.0018 2.00E-05 -0.01409"
         rpy="0 0 0" />
       <mass
         value="0.47694" />
       <inertia
         ixx="0.00068432"
-        ixy="2.81E-07"
-        ixz="-4.70E-06"
+        ixy="2.75E-07"
+        ixz="-4.79E-06"
         iyy="0.00060081"
-        iyz="-7.48E-07"
+        iyz="7.48E-07"
         izz="0.000265072" />
     </inertial>
     <visual>
@@ -1919,7 +1447,7 @@
     type="revolute">
     <origin
       xyz="0.154950006 0.015000026 0"
-      rpy="3.14133862 -1.570796312 0" />
+      rpy="3.141592654 -1.570796312 0" />
     <parent
       link="ELBOW_L" />
     <child
@@ -1978,7 +1506,7 @@
     type="revolute">
     <origin
       xyz="0 0 0"
-      rpy="0 1.570796327 0" />
+      rpy="3.141592654 -1.570796312 0" />
     <parent
       link="FOREARM_L" />
     <child
@@ -1996,17 +1524,17 @@
     name="PALM_L">
     <inertial>
       <origin
-        xyz="-0.00201 -0.00082 -0.02323"
+        xyz="-0.000839502 0.035302367 0.0123746"
         rpy="0 0 0" />
       <mass
-        value="0.20633" />
+        value="0.46302" />
       <inertia
-        ixx="0.00014"
-        ixy="0"
-        ixz="0"
-        iyy="0.00018"
-        iyz="-0.00001"
-        izz="0.00023" />
+        ixx="0.000988652"
+        ixy="-1.17E-05"
+        ixz="4.32E-06"
+        iyy="0.000441921"
+        iyz="0.000150804"
+        izz="0.001248688" />
     </inertial>
     <visual>
       <origin
@@ -2036,602 +1564,12 @@
     name="WRIST_YAW_L"
     type="revolute">
     <origin
-      xyz="-0.13295 0 0"
-      rpy="0 -1.570796327 0" />
+      xyz="0 0 0"
+      rpy="3.141592654 -1.570796327 0" />
     <parent
       link="WRIST_L" />
     <child
       link="PALM_L" />
-    <axis
-      xyz="0 0 -1" />
-    <limit
-      command_effort="0"
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
-  </joint>
-  <link
-    name="INDEX_BASE_L">
-    <inertial>
-      <origin
-        xyz="0.01752 0.00639 -0.00205"
-        rpy="0 0 0" />
-      <mass
-        value="0.0227" />
-      <inertia
-        ixx="0"
-        ixy="0"
-        ixz="0"
-        iyy="0.00001"
-        iyz="0"
-        izz="0.00001" />
-    </inertial>
-    <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/INDEX_BASE_L.STL" />
-      </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.792156863 0.819607843 0.933333333 1" />
-      </material>
-    </visual>
-    <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/INDEX_BASE_L.STL" />
-      </geometry>
-    </collision>
-  </link>
-  <joint
-    name="PALM_AXIAL_L"
-    type="revolute">
-    <origin
-      xyz="-0.024532 0.008 -0.0115"
-      rpy="3.141592653 0 -1.5708" />
-    <parent
-      link="PALM_L" />
-    <child
-      link="INDEX_BASE_L" />
-    <axis
-      xyz="0 0 -1" />
-    <limit
-      command_effort="0"
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
-  </joint>
-  <link
-    name="INDEX_PROXIMAL_L">
-    <inertial>
-      <origin
-        xyz="0.01634 0.00059 0.00045"
-        rpy="0 0 0" />
-      <mass
-        value="0.03741" />
-      <inertia
-        ixx="0"
-        ixy="0"
-        ixz="0"
-        iyy="0.00001"
-        iyz="0"
-        izz="0.00001" />
-    </inertial>
-    <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/INDEX_PROXIMAL_L.STL" />
-      </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.792156863 0.819607843 0.933333333 1" />
-      </material>
-    </visual>
-    <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/INDEX_PROXIMAL_L.STL" />
-      </geometry>
-    </collision>
-  </link>
-  <joint
-    name="INDEX_MCP_PITCH_L"
-    type="revolute">
-    <origin
-      xyz="0.04 0.008 -0.008"
-      rpy="-1.5708 0 0" />
-    <parent
-      link="INDEX_BASE_L" />
-    <child
-      link="INDEX_PROXIMAL_L" />
-    <axis
-      xyz="0 0 1" />
-    <limit
-      command_effort="0"
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
-  </joint>
-  <link
-    name="INDEX_MIDDLE_L">
-    <inertial>
-      <origin
-        xyz="0.01736 0.00178 -0.00012"
-        rpy="0 0 0" />
-      <mass
-        value="0.03792" />
-      <inertia
-        ixx="0"
-        ixy="0"
-        ixz="0"
-        iyy="0.00001"
-        iyz="0"
-        izz="0.00001" />
-    </inertial>
-    <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/INDEX_MIDDLE_L.STL" />
-      </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.792156863 0.819607843 0.933333333 1" />
-      </material>
-    </visual>
-    <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/INDEX_MIDDLE_L.STL" />
-      </geometry>
-    </collision>
-  </link>
-  <joint
-    name="INDEX_PIP_PITCH_L"
-    type="revolute">
-    <origin
-      xyz="0.05 0 0"
-      rpy="0 0 0" />
-    <parent
-      link="INDEX_PROXIMAL_L" />
-    <child
-      link="INDEX_MIDDLE_L" />
-    <axis
-      xyz="0 0 -1" />
-    <limit
-      command_effort="0"
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
-  </joint>
-  <link
-    name="MIDDLE_BASE_L">
-    <inertial>
-      <origin
-        xyz="0.01626 0.00593 0.00188"
-        rpy="0 0 0" />
-      <mass
-        value="0.02446" />
-      <inertia
-        ixx="0"
-        ixy="0"
-        ixz="0"
-        iyy="0.00001"
-        iyz="0"
-        izz="0.00001" />
-    </inertial>
-    <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/MIDDLE_BASE_L.STL" />
-      </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.792156863 0.819607843 0.933333333 1" />
-      </material>
-    </visual>
-    <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/MIDDLE_BASE_L.STL" />
-      </geometry>
-    </collision>
-  </link>
-  <joint
-    name="PALM_AXIAL_AUX_L"
-    type="revolute">
-    <origin
-      xyz="0.024532 0.008 -0.0115"
-      rpy="0 0 -1.5708" />
-    <parent
-      link="PALM_L" />
-    <child
-      link="MIDDLE_BASE_L" />
-    <axis
-      xyz="0 0 1" />
-    <limit
-      command_effort="0"
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
-  </joint>
-  <link
-    name="MIDDLE_PROXIMAL_L">
-    <inertial>
-      <origin
-        xyz="0.01634 0.00058 -0.00045"
-        rpy="0 0 0" />
-      <mass
-        value="0.03741" />
-      <inertia
-        ixx="0"
-        ixy="0"
-        ixz="0"
-        iyy="0.00001"
-        iyz="0"
-        izz="0.00001" />
-    </inertial>
-    <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/MIDDLE_PROXIMAL_L.STL" />
-      </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.792156863 0.819607843 0.933333333 1" />
-      </material>
-    </visual>
-    <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/MIDDLE_PROXIMAL_L.STL" />
-      </geometry>
-    </collision>
-  </link>
-  <joint
-    name="MIDDLE_MCP_PITCH_L"
-    type="revolute">
-    <origin
-      xyz="0.04 0.008 0.008"
-      rpy="1.5708 0 0" />
-    <parent
-      link="MIDDLE_BASE_L" />
-    <child
-      link="MIDDLE_PROXIMAL_L" />
-    <axis
-      xyz="0 0 1" />
-    <limit
-      command_effort="0"
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
-  </joint>
-  <link
-    name="MIDDLE_MIDDLE_L">
-    <inertial>
-      <origin
-        xyz="0.01736 0.00178 0.00012"
-        rpy="0 0 0" />
-      <mass
-        value="0.03792" />
-      <inertia
-        ixx="0"
-        ixy="0"
-        ixz="0"
-        iyy="0.00001"
-        iyz="0"
-        izz="0.00001" />
-    </inertial>
-    <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/MIDDLE_MIDDLE_L.STL" />
-      </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.792156863 0.819607843 0.933333333 1" />
-      </material>
-    </visual>
-    <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/MIDDLE_MIDDLE_L.STL" />
-      </geometry>
-    </collision>
-  </link>
-  <joint
-    name="MIDDLE_PIP_PITCH_L"
-    type="revolute">
-    <origin
-      xyz="0.05 0 0"
-      rpy="0 0 0" />
-    <parent
-      link="MIDDLE_PROXIMAL_L" />
-    <child
-      link="MIDDLE_MIDDLE_L" />
-    <axis
-      xyz="0 0 1" />
-    <limit
-      command_effort="0"
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
-  </joint>
-  <link
-    name="THUMB_PROXIMAL_L">
-    <inertial>
-      <origin
-        xyz="0.03223 0.00066 0.00044"
-        rpy="0 0 0" />
-      <mass
-        value="0.03865" />
-      <inertia
-        ixx="0.00001"
-        ixy="0"
-        ixz="0"
-        iyy="0.00001"
-        iyz="0"
-        izz="0.00001" />
-    </inertial>
-    <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/THUMB_PROXIMAL_L.STL" />
-      </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.792156863 0.819607843 0.933333333 1" />
-      </material>
-    </visual>
-    <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/THUMB_PROXIMAL_L.STL" />
-      </geometry>
-    </collision>
-  </link>
-  <joint
-    name="THUMB_MCP_PITCH_L"
-    type="revolute">
-    <origin
-      xyz="5.00E-05 -0.03205 -0.0035"
-      rpy="1.5708 0 -1.5708" />
-    <parent
-      link="PALM_L" />
-    <child
-      link="THUMB_PROXIMAL_L" />
-    <axis
-      xyz="0 0 1" />
-    <limit
-      command_effort="0"
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
-  </joint>
-  <link
-    name="THUMB_MIDDLE_L">
-    <inertial>
-      <origin
-        xyz="0.02288 0.00209 0.00015"
-        rpy="0 0 0" />
-      <mass
-        value="0.02022" />
-      <inertia
-        ixx="0"
-        ixy="0"
-        ixz="0"
-        iyy="0.00001"
-        iyz="0"
-        izz="0" />
-    </inertial>
-    <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/THUMB_MIDDLE_L.STL" />
-      </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.792156863 0.819607843 0.933333333 1" />
-      </material>
-    </visual>
-    <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/THUMB_MIDDLE_L.STL" />
-      </geometry>
-    </collision>
-  </link>
-  <joint
-    name="THUMB_PIP_PITCH_L"
-    type="revolute">
-    <origin
-      xyz="0.05 0 0"
-      rpy="0 0 0" />
-    <parent
-      link="THUMB_PROXIMAL_L" />
-    <child
-      link="THUMB_MIDDLE_L" />
-    <axis
-      xyz="0 0 1" />
-    <limit
-      command_effort="0"
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
-  </joint>
-  <link
-    name="NECK">
-    <inertial>
-      <origin
-        xyz="0 0.00017 -0.00489"
-        rpy="0 0 0" />
-      <mass
-        value="0.34044" />
-      <inertia
-        ixx="0.000199"
-        ixy="1.56E-05"
-        ixz="-2.91E-05"
-        iyy="0.000274"
-        iyz="-2.51E-06"
-        izz="0.000167" />
-    </inertial>
-    <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/NECK.STL" />
-      </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.792156863 0.819607843 0.933333333 1" />
-      </material>
-    </visual>
-    <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/NECK.STL" />
-      </geometry>
-    </collision>
-  </link>
-  <joint
-    name="HEAD_YAW"
-    type="revolute">
-    <origin
-      xyz="-0.069373655 0 0.230835692"
-      rpy="0 0 0" />
-    <parent
-      link="BASE_LINK" />
-    <child
-      link="NECK" />
-    <axis
-      xyz="0 0 -1" />
-    <limit
-      command_effort="0"
-      lower="0"
-      upper="0"
-      effort="0"
-      velocity="0" />
-  </joint>
-  <link
-    name="HEAD">
-    <inertial>
-      <origin
-        xyz="0.00094 0.0631 -1.00E-05"
-        rpy="0 0 0" />
-      <mass
-        value="0.67367" />
-      <inertia
-        ixx="0.004633"
-        ixy="9.34E-05"
-        ixz="0.000261"
-        iyy="0.003171"
-        iyz="1.21E-06"
-        izz="0.004426" />
-    </inertial>
-    <visual>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/HEAD.STL" />
-      </geometry>
-      <material
-        name="">
-        <color
-          rgba="0.792156863 0.819607843 0.933333333 1" />
-      </material>
-    </visual>
-    <collision>
-      <origin
-        xyz="0 0 0"
-        rpy="0 0 0" />
-      <geometry>
-        <mesh
-          filename="package://TH02-A7-FULL/meshes/HEAD.STL" />
-      </geometry>
-    </collision>
-  </link>
-  <joint
-    name="HEAD_PITCH"
-    type="revolute">
-    <origin
-      xyz="0 0 0"
-      rpy="1.570796327 0 0" />
-    <parent
-      link="NECK" />
-    <child
-      link="HEAD" />
     <axis
       xyz="0 0 1" />
     <limit
