@@ -1210,7 +1210,7 @@
     name="PALM_AXIAL_R"
     type="revolute">
     <origin
-      xyz="0.024532 -0.008 -0.0115"
+      xyz="0.024532 -0.008 0.12145"
       rpy="3.141592653 0 1.5708" />
     <parent
       link="PALM_R" />
@@ -1387,7 +1387,7 @@
     name="PALM_AXIAL_AUX_R"
     type="revolute">
     <origin
-      xyz="-0.024532 -0.008 -0.0115"
+      xyz="-0.024532 -0.008 0.12145"
       rpy="0 0 1.5708" />
     <parent
       link="PALM_R" />
@@ -1564,7 +1564,7 @@
     name="THUMB_MCP_PITCH_R"
     type="revolute">
     <origin
-      xyz="-5.00E-05 0.03205 -0.0035"
+      xyz="-5.00E-05 0.03205 0.12945"
       rpy="1.5708 0 1.5708" />
     <parent
       link="PALM_R" />
@@ -2095,7 +2095,7 @@
     name="PALM_AXIAL_L"
     type="revolute">
     <origin
-      xyz="-0.024532 0.008 -0.0115"
+      xyz="-0.024532 0.008 0.12145"
       rpy="3.141592653 0 -1.5708" />
     <parent
       link="PALM_L" />
@@ -2272,7 +2272,7 @@
     name="PALM_AXIAL_AUX_L"
     type="revolute">
     <origin
-      xyz="0.024532 0.008 -0.0115"
+      xyz="0.024532 0.008 0.12145"
       rpy="0 0 -1.5708" />
     <parent
       link="PALM_L" />
@@ -2449,7 +2449,7 @@
     name="THUMB_MCP_PITCH_L"
     type="revolute">
     <origin
-      xyz="5.00E-05 -0.03205 -0.0035"
+      xyz="5.00E-05 -0.03205 0.12945"
       rpy="1.5708 0 -1.5708" />
     <parent
       link="PALM_L" />
