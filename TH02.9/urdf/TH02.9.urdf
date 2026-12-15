@@ -2154,7 +2154,7 @@
     name="HIP_YAW_L"
     type="revolute">
     <origin
-      xyz="-0.11739 -0.15392 -0.06275"
+      xyz="-0.11739 -0.15392 -0.0625"
       rpy="-1.5708 0 -0.82955" />
     <parent
       link="PELVIS" />
@@ -2508,7 +2508,7 @@
     name="HIP_YAW_R"
     type="revolute">
     <origin
-      xyz="-0.117394181 -0.153917862 0.06225"
+      xyz="-0.117394181 -0.153917862 0.0625"
       rpy="-1.570796327 0 -0.829554993" />
     <parent
       link="PELVIS" />
